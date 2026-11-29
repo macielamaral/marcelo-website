@@ -20,7 +20,7 @@ Git-native **Quarto + GitHub Pages** research website for **Marcelo Maciel Amara
 | `blog/`, `2023/`–`2026/`, `category/` | Blog index (`/blog/` + RSS `/blog/index.xml`), new dated essays plus all 14 historical essays retained at their exact WordPress `/YYYY/MM/DD/<slug>/` permalinks, and `/category/{science,code,culture,open-sourcing}/` archive pages |
 | `venture/`, `bio/`, `creator/`, `books/`, `consulting-services/`, `contact/`, `privacy-policy/` | Venture, biography, music and books (`/gpts/` noindex redirect to `/creator/`), consulting, contact, and static-site privacy policy |
 | `data/` | `publications.yml`, `projects.yml`, `migration-inventory.yml`, and `schemas/agent-submission.schema.json` |
-| `scripts/` | `build_publications.py`, `upgrade_redirects.py`, `validate_site.py`, `import_research_update.py`, and `link_zenodo.py` |
+| `scripts/` | `build_publications.py`, `upgrade_redirects.py`, `normalize_sitemap.py`, `validate_site.py`, `import_research_update.py`, and `link_zenodo.py` |
 | `config/custom-domain/` | Staged (inactive) `CNAME` and `robots.txt` templates retained as migration references |
 | `docs/` | `design-system.md`, `migration-report.md`, `zenodo-workflow.md`, and `deployment-and-domain.md` |
 | `AGENTS.md`, `STATUS.md`, `NEXT.md` | Agent governance policy and Shared Memory Protocol state |
@@ -48,6 +48,8 @@ quarto preview
 ```
 
 ---
+
+The post-render sitemap hook converts directory `index.html` URLs to their canonical directory URLs and removes duplicates from incremental builds. Validation checks sitemap agreement with indexable pages.
 
 ## 3. Maintainer Workflows
 

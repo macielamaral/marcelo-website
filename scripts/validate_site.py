@@ -5,6 +5,7 @@ import re
 import subprocess
 import sys
 import urllib.parse
+import xml.etree.ElementTree as ET
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -25,6 +26,8 @@ class PageInspector(HTMLParser):
         self.has_title = False
         self.has_meta_desc = False
         self.has_canonical = False
+        self.canonical_url: str | None = None
+        self.noindex = False
         self.is_redirect = False
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
@@ -38,6 +41,9 @@ class PageInspector(HTMLParser):
         if tag == "title":
             self.has_title = True
         if tag == "meta":
+            if (ad.get("name") or "").lower() in ("robots", "googlebot"):
+                directives = re.split(r"[\s,]+", (ad.get("content") or "").lower())
+                self.noindex = self.noindex or any(d in directives for d in ("noindex", "none"))
             if (ad.get("name") or "").lower() == "description" and (ad.get("content") or "").strip():
                 self.has_meta_desc = True
             if (ad.get("http-equiv") or "").lower() == "refresh":
@@ -46,6 +52,7 @@ class PageInspector(HTMLParser):
             rel_tokens = (ad.get("rel") or "").lower().split()
             if "canonical" in rel_tokens and (ad.get("href") or "").strip():
                 self.has_canonical = True
+                self.canonical_url = ad["href"].strip()
             if ad.get("href") and any(r in rel_tokens for r in ("stylesheet", "icon")):
                 self.media.append(ad["href"])
         if tag == "script" and ad.get("src"):
@@ -134,6 +141,7 @@ def main() -> None:
             errors.append(f"Invalid Zenodo DOI format in {p['id']}: {p['zenodo_doi']}")
 
     html_files = sorted(SITE_DIR.rglob("*.html"))
+    indexable_urls: set[str] = set()
     for hf in html_files:
         inspector = PageInspector()
         raw_html = hf.read_text(encoding="utf-8", errors="replace")
@@ -144,6 +152,8 @@ def main() -> None:
             errors.append(f"SEO: Missing <link rel='canonical'> in {rel_hf}")
         if not inspector.is_redirect and not inspector.has_meta_desc:
             errors.append(f"SEO: Missing <meta name='description'> in {rel_hf}")
+        if inspector.canonical_url and not inspector.is_redirect and not inspector.noindex:
+            indexable_urls.add(inspector.canonical_url)
 
         for link in inspector.links:
             t, escaped = resolve_local_target(hf, link, subpath_prefix)
@@ -161,6 +171,20 @@ def main() -> None:
 
         for missing_alt in inspector.imgs_missing_alt:
             errors.append(f"Accessibility: <img> missing alt attribute in {rel_hf}: {missing_alt}")
+
+    sitemap_path = SITE_DIR / "sitemap.xml"
+    if sitemap_path.exists():
+        try:
+            sitemap = ET.parse(sitemap_path)
+            sitemap_urls = [loc.text or "" for loc in sitemap.findall("{*}url/{*}loc")]
+            if len(sitemap_urls) != len(set(sitemap_urls)):
+                errors.append("SEO: Duplicate sitemap URLs")
+            for url in sorted(set(sitemap_urls) - indexable_urls):
+                errors.append(f"SEO: Noncanonical or non-indexable sitemap URL: {url}")
+            for url in sorted(indexable_urls - set(sitemap_urls)):
+                errors.append(f"SEO: Canonical page missing from sitemap: {url}")
+        except ET.ParseError as exc:
+            errors.append(f"SEO: Invalid sitemap XML: {exc}")
 
     home_html = SITE_DIR / "index.html"
     if not home_html.exists():
@@ -207,7 +231,7 @@ def main() -> None:
 
     print(
         f"VALIDATION PASSED: {len(html_files)} HTML pages, {len(pubs)} publications, "
-        "all internal links, subpath assets, canonical tags, PDF output, aliases, SEO metadata, and privacy boundaries verified."
+        "all internal links, subpath assets, canonical tags, sitemap agreement, PDF output, aliases, SEO metadata, and privacy boundaries verified."
     )
 
 

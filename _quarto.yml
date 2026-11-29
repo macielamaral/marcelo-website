@@ -3,6 +3,7 @@ project:
   output-dir: _site
   post-render:
     - scripts/upgrade_redirects.py
+    - scripts/normalize_sitemap.py
   render:
     - "*.qmd"
     - "!private/**"
