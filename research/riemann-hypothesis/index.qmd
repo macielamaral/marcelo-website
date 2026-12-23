@@ -27,7 +27,7 @@ include-after-body:
 
 How can aperiodic geometry help us understand the arithmetic of prime powers and the zeros of zeta and Dirichlet $L$-functions?
 
-This independent research direction brings together Fibonacci cut-and-project geometry, adelic congruence windows, and statistical descriptions of prime powers. The current results appear in three research preprints. They establish finite reconstruction results and an analytic criterion using an external theorem; an independent proof of the required cancellation remains open.
+This independent research direction brings together Fibonacci cut-and-project geometry, adelic congruence windows, and statistical descriptions of prime powers. The current research preprints develop finite reconstruction results and analytic criteria for critical-line zeros. An independent arithmetic proof of the required bounds remains open.
 
 ## Prime-power ramps and finite reconstruction
 
@@ -59,9 +59,15 @@ $$
 
 for every nontrivial zero $\rho$ of either function. Requiring these bounds along a sequence $\eta\to0^+$ yields the critical-line assertion for both functions [@amaral2026primepowerramps, Theorem 6].
 
-**The open step is an independent arithmetic proof of the moment bound.** Recovering coefficients prime by prime, or checking finitely many samples, does not supply cancellation across an entire window. The three preprints do not claim such an independent Riemann Hypothesis proof.
+**The open step is an independent arithmetic proof of the moment bound.** Recovering coefficients prime by prime, or checking finitely many samples, does not supply cancellation across an entire window. These preprints do not claim such an independent Riemann Hypothesis proof.
 
 ## Companion preprints
+
+### Fibonacci lines and prime annuli
+
+*From Fibonacci lines to a conductor-five prime annulus*, with Michael Rios, studies square-sampled centered prime counts and an equivalent Gaussian-energy criterion for critical-line zeros of zeta and the conductor-five quadratic Dirichlet $L$-function. It connects the character weights to Fibonacci inflation and a degree-five isogeny. An independent arithmetic bound on the shortfalls or energy remains open [@amaral2026fibonacciannulus].
+
+[Gauge Freedom Field Note 005](https://www.gaugefreedom.com/from-fibonacci-lines-to-a-conductor-five-prime-annulus/) · Research preprint, November 30, 2026 · [DOI](https://doi.org/10.65323/gf-lab.2026.005) · [PDF](https://www.gaugefreedom.com/wp-content/uploads/2026/11/Fibonacci-annulus-Gauge-Freedom-Field-Notes-005.pdf)
 
 ### Fibonacci window geometry
 
@@ -79,6 +85,6 @@ for every nontrivial zero $\rho$ of either function. Requiring these bounds alon
 
 - [Prime-power ramps on adelic windows and the degree-five Tate correspondence](https://www.gaugefreedom.com/prime-power-ramps-on-adelic-windows-and-the-degree-five-tate-correspondence/) — *Gauge Freedom Field Notes*, research preprint, November 23, 2026. [DOI](https://doi.org/10.65323/gf-lab.2026.004) · [PDF](https://www.gaugefreedom.com/wp-content/uploads/2026/11/prime-power-ramps.pdf) · [Public reproducibility supplement](https://www.gaugefreedom.com/wp-content/uploads/2026/11/prime-power-ramps-supplement.zip).
 - [The Riemann Hypothesis, Fibonacci Geometry, and a Seventeenth Sample](../../2026/11/23/riemann-hypothesis-fibonacci-prime-power-ramps/index.qmd) — an introduction to the three preprints and the remaining cancellation question.
-- [Publications and BibTeX](../../publications/index.qmd) — all three records are classified as preprints or research notes.
+- [Publications and BibTeX](../../publications/index.qmd) — these records are classified as preprints or research notes.
 
 ## References

@@ -1,4 +1,24 @@
 publications:
+  - id: amaral2026fibonacciannulus
+    title: "From Fibonacci lines to a conductor-five prime annulus"
+    authors: ["Marcelo Maciel Amaral", "Michael Rios"]
+    year: 2026
+    date: "2026-11-30"
+    venue: "Gauge Freedom Field Notes"
+    type: research-note
+    status: preprint
+    category: "Riemann Hypothesis and Arithmetic Geometry"
+    featured: false
+    doi: "10.65323/gf-lab.2026.005"
+    arxiv: null
+    zenodo_doi: null
+    url: "https://www.gaugefreedom.com/from-fibonacci-lines-to-a-conductor-five-prime-annulus/"
+    pdf_url: "https://www.gaugefreedom.com/wp-content/uploads/2026/11/Fibonacci-annulus-Gauge-Freedom-Field-Notes-005.pdf"
+    repo_url: null
+    project: "riemann-hypothesis"
+    keywords: ["Riemann Hypothesis", "Fibonacci inflation", "prime annuli", "Gaussian energy", "Dirichlet L-functions"]
+    abstract: "Studies square-sampled centered prime counts and an equivalent Gaussian-energy criterion for critical-line zeros of zeta and the conductor-five quadratic Dirichlet L-function. Relates the character weights to Fibonacci inflation and a degree-five isogeny; the independent arithmetic bound on the shortfalls or energy remains open."
+
   - id: amaral2026primepowerramps
     title: "Prime-power ramps on adelic windows and the degree-five Tate correspondence"
     authors: ["Marcelo Maciel Amaral"]

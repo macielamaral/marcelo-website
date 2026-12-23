@@ -7,9 +7,13 @@ bibliography: ../publications/references.bib
 ::: {.project-meta}
 **Domain:** [Topological Quantum Computing](../research/quantum-computing/index.qmd)  
 **Research Status:** <span class="status-pill status-verified">Active — Preprint & Open-Source Code (v1.1)</span>  
-**Source Repository:** [github.com/macielamaral/quasicrystal-inflation-code](https://github.com/macielamaral/quasicrystal-inflation-code) (MIT License)  
-**Primary Preprint:** [arXiv:2506.21643](https://arxiv.org/abs/2506.21643) · **Zenodo DOI:** *Pending explicit deposit*  
 **Full Structured Article:** [Read Website Article →](../publications/articles/fibonacci-quasicrystal-inflation-code/index.qmd)
+:::
+
+::: {.hero-actions}
+[Simulation Example](https://github.com/macielamaral/quasicrystal-inflation-code/blob/main/simulations/run_b_gate_scalable_quantum_verification.py){.btn .btn-primary}
+[Source Code · MIT](https://github.com/macielamaral/quasicrystal-inflation-code){.btn .btn-outline-primary}
+[Read the Preprint](https://arxiv.org/abs/2506.21643){.btn .btn-outline-primary}
 :::
 
 ## Scientific Question & Conceptual Overview
@@ -24,22 +28,26 @@ Building on our 2022 *Symmetry* study showing that Fibonacci quasicrystal tiling
 
 Let $\mathcal{F}_n \subset (\mathbb{C}^2)^{\otimes n}$ denote the subspace of $n$-qubit computational basis strings $|x_1 x_2 \dots x_n\rangle$ satisfying $x_i x_{i+1} \neq 00$ for $1 \le i < n$. Its dimension satisfies the Fibonacci recurrence
 
+::: {.overflow-auto}
 $$
 \dim \mathcal{F}_n = F_{n+2}, \qquad \lim_{n \to \infty} \frac{\dim \mathcal{F}_{n+1}}{\dim \mathcal{F}_n} = \varphi = \frac{1 + \sqrt{5}}{2}.
 $$
+:::
 
 Via an explicit inflation isometry $V$ and local Temperley–Lieb generators $\{E_i\}$ acting on $\mathcal{F}_n$ with loop parameter $\varphi$, the braid generators
 
+::: {.overflow-auto}
 $$
 \sigma_i = e^{-4\pi i / 5} P_{\mathbf{1}}^{(i)} + e^{3\pi i / 5} P_{\tau}^{(i)}
 $$
+:::
 
 satisfy exact unitarity $\sigma_i^\dagger \sigma_i = \mathbf{1}$ and the Artin braid relation $\sigma_i \sigma_{i+1} \sigma_i = \sigma_{i+1} \sigma_i \sigma_{i+1}$ on the physical Fibonacci subspace.
 
 ## Main Verified Results & Code
 
 - **`src/qic_core.py`** in [`quasicrystal-inflation-code`](https://github.com/macielamaral/quasicrystal-inflation-code) implements basis enumeration, the inflation isometry $V$, Temperley–Lieb projectors, unitary braid operators, local constraint Hamiltonians, and automated algebraic verification checks.
-- Integrated as a gate-based benchmark engine inside [GaugeBench](gaugebench.qmd).
+- Related software: [GaugeBench](gaugebench.qmd) demonstrates receipt verification using mock QIC benchmark data.
 
 ## Collaborators & Lineage
 

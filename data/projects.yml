@@ -52,7 +52,7 @@ projects:
     repo_url: "https://github.com/macielamaral/gaugebench"
     zenodo_doi: null
     publications: ["amaral2026gaugebench", "amaral2025qic"]
-    summary: "Benchmark suites wrapping gate-based (QIC) and annealing physics engines with cryptographically verifiable Content-Addressable Receipts (CARs)."
+    summary: "Receipt generation and verification for scientific benchmark records, demonstrated with mock quantum benchmark data and Content-Addressable Receipts (CARs)."
 
   - id: hybrid-adaptive-networks
     title: "Hybrid Adaptive Networks: Memory, Prediction, and Energy Efficiency"

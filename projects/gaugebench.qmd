@@ -1,22 +1,27 @@
 ---
 title: "GaugeBench — Verifiable Quantum Benchmarking"
-description: "Living project record for GaugeBench: verifiable quantum benchmarking with Content-Addressable Receipts (CARs)."
+description: "GaugeBench: open-source receipt verification demos with mock quantum benchmark data and Content-Addressable Receipts (CARs)."
 bibliography: ../publications/references.bib
 ---
 
 ::: {.project-meta}
 **Domain:** [Topological Quantum Computing](../research/quantum-computing/index.qmd) · [Venture](../venture/index.qmd)  
-**Research Status:** <span class="status-pill status-verified">Active — Public Open-Source Repository</span>  
-**Source Repository:** [github.com/macielamaral/gaugebench](https://github.com/macielamaral/gaugebench)
+**Research Status:** <span class="status-pill status-verified">Public Software — Receipt Verification Demos</span>
 :::
+
+::: {.hero-actions}
+[Try the Receipt Demo](https://github.com/macielamaral/gaugebench/blob/main/demo/README.md){.btn .btn-primary}
+[Source Code](https://github.com/macielamaral/gaugebench){.btn .btn-outline-primary}
+:::
+
+**Demo scope:** The public QIC and hierarchy runners use mock benchmark data to demonstrate receipt generation and verification.
 
 ## Motivation & Overview
 
-Benchmarking quantum simulators and hardware backends often suffers from opaque configuration drift, non-reproducible post-processing, and unverifiable execution claims. **GaugeBench** [@amaral2026gaugebench] provides an open benchmark harness that wraps two distinct physics engines:
+Scientific benchmark results need a clear record of their configuration, provenance, and output files. **GaugeBench** [@amaral2026gaugebench] packages those artifacts with **Content-Addressable Receipts (CARs)** so others can check their integrity.
 
-- **QIC Engine (Gate-Based / IBM-compatible):** Circuits derived from the [Quasicrystal Inflation Code](quasicrystal-inflation-code.qmd) [@amaral2025qic] testing constrained Fibonacci-subspace state preparation and braid gate fidelity.
-- **Hierarchy Engine (Quantum Annealing / D-Wave-compatible):** Constrained Ising/QUBO problem instances probing hierarchical frustration and energy landscapes.
+The public demos generate and verify receipt bundles, detect changes to bundled files, and wrap existing exports for later verification. They can be explored locally without quantum-cloud credentials. The [QIC runner](https://github.com/macielamaral/gaugebench/blob/main/gaugebench/runners/qic.py) and [hierarchy runner](https://github.com/macielamaral/gaugebench/blob/main/gaugebench/runners/hierarchy.py) supply illustrative metrics; these are not measurements from a simulator or quantum processor.
 
-Every benchmark execution emits a cryptographically verifiable **Content-Addressable Receipt (CAR)** recording input circuit/Hamiltonian hashes, backend parameters, raw measurement counts, and deterministic verification checks—executable reproducibly on free local simulators or cloud quantum hardware backends.
+Receipt verification establishes artifact integrity. Scientific validity and evidence of hardware execution require separate checks. For the underlying Fibonacci-anyon simulation research, see the [Quasicrystal Inflation Code project](quasicrystal-inflation-code.qmd) [@amaral2025qic].
 
 ## References

@@ -99,6 +99,11 @@ Quantum gravity has been a central theme of my research, from gauge-theoretic fo
 [Explore Quantum Gravity Research →](research/quantum-gravity/index.qmd)
 :::
 
+## Research Updates
+
+- **April 12, 2027 · APS Global Physics Summit:** Accepted oral presentation, “Information-Theoretically Efficient Linear Reservoirs with Gaussian Noise: What Does Size Buy?” at the Atlanta meeting. [Conference program](https://summit.aps.org/schedule/).
+- **December 18, 2026 · Rule30PrizeKit:** My Lean-formalized partial results were incorporated into the [Wolfram Institute’s Rule30PrizeKit](https://github.com/WolframInstitute/Rule30PrizeKit). Maintainer confirmations: [contribution #732](https://github.com/WolframInstitute/Rule30PrizeKit/pull/732#issuecomment-7850490793) and [#733](https://github.com/WolframInstitute/Rule30PrizeKit/pull/733#issuecomment-7850491684).
+
 ## Primary Research Directions
 
 :::: {.card-grid}
@@ -186,7 +191,7 @@ Computational exploration of tiling spaces, quasicrystal growth, and cosmologica
 ::: {#latest-writing}
 :::
 
-[Browse All 14 Essays & Series Posts →](blog/index.qmd) · [Technical Research Notes →](notes/index.qmd)
+[Browse All Essays & Series Posts →](blog/index.qmd) · [Technical Research Notes →](notes/index.qmd)
 
 ## Open Science & Collaboration
 

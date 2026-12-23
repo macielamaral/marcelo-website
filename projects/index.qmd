@@ -56,7 +56,7 @@ Procedural $C_5$ and $C_4$ clock dynamics on the 10-shell decomposition of $E_8$
 
 ### [GaugeBench](gaugebench.qmd)
 
-Verifiable quantum benchmarking wrapping gate-based (QIC) and annealing physics engines with Content-Addressable Receipts (CARs).
+Receipt generation and verification for scientific benchmark records, demonstrated with mock quantum benchmark data.
 </div>
 [Open Project →](gaugebench.qmd)
 :::

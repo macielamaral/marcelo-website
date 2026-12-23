@@ -527,7 +527,7 @@ PhilSci-Archive, 10995 (2014)
 :::
 :::
 
-## Preprints / Research Notes — Gauge Freedom Field Notes (3)
+## Preprints / Research Notes — Gauge Freedom Field Notes (4)
 
 ::: {.pub-item}
 ::: {.pub-title}
@@ -556,6 +556,21 @@ Gauge Freedom Field Notes (May 22, 2026)
 :::
 ::: {.pub-links}
 <span class="status-pill status-preprint">Preprint / Research Note</span> [DOI: 10.65323/gf-lab.2026.001](https://doi.org/10.65323/gf-lab.2026.001) [PDF](https://www.gaugefreedom.com/wp-content/uploads/2026/05/Seed-Window-miRNAs.pdf)
+:::
+:::
+
+::: {.pub-item}
+::: {.pub-title}
+[From Fibonacci lines to a conductor-five prime annulus](https://www.gaugefreedom.com/from-fibonacci-lines-to-a-conductor-five-prime-annulus/)
+:::
+::: {.pub-authors}
+Marcelo Maciel Amaral, Michael Rios
+:::
+::: {.pub-venue}
+Gauge Freedom Field Notes (November 30, 2026)
+:::
+::: {.pub-links}
+<span class="status-pill status-preprint">Preprint / Research Note</span> [DOI: 10.65323/gf-lab.2026.005](https://doi.org/10.65323/gf-lab.2026.005) [PDF](https://www.gaugefreedom.com/wp-content/uploads/2026/11/Fibonacci-annulus-Gauge-Freedom-Field-Notes-005.pdf)
 :::
 :::
 

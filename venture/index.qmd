@@ -1,11 +1,13 @@
 ---
 title: "Venture"
-description: "Gauge Freedom, Inc. — research, scientific software, collaboration, and consulting in energy-efficient AI, quantum computing, and verifiable computation."
+description: "Gauge Freedom, Inc. — energy-efficient AI, quantum computing, scientific software, and Intelexta for documenting and reviewing AI-assisted work."
 ---
 
 ## Gauge Freedom, Inc.
 
 [Gauge Freedom](https://www.gaugefreedom.com/) is a research-driven technology company I co-founded in 2025 to connect fundamental science with practical computational innovation. A California benefit corporation, its interests include energy-efficient artificial intelligence, quantum computing, verifiable AI systems, and open scientific software, drawing on mathematical physics and information theory.
+
+Gauge Freedom develops [Intelexta](https://www.intelexta.com/) to help researchers, editors, and teams document reviews of AI-assisted work and verify the integrity of the resulting records through portable reports and receipts.
 
 We welcome collaborations and consulting opportunities in scientific modeling and advanced computational methods, particularly energy-efficient AI and quantum computing.
 
