@@ -91,7 +91,7 @@ Relational gauge symmetry, code-theoretic reality, the self-simulation hypothesi
 
 ### [Riemann Hypothesis & Arithmetic Geometry](riemann-hypothesis/index.qmd)
 
-Prime-power ramps, Fibonacci windows, zeta statistics, and a sampled criterion for critical-line zeros. The independent cancellation estimate remains open.
+Independent research on Fibonacci geometry, an integer criterion for two critical lines, and Lean-verified finite sampling. The arithmetic bound remains open.
 </div>
 [Open Research Direction →](riemann-hypothesis/index.qmd)
 :::

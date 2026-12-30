@@ -625,7 +625,22 @@ Marcelo Maciel Amaral
 Gauge Freedom Field Notes (November 23, 2026)
 :::
 ::: {.pub-links}
-<span class="status-pill status-preprint">Preprint / Research Note</span> [DOI: 10.65323/gf-lab.2026.004](https://doi.org/10.65323/gf-lab.2026.004) [PDF](https://www.gaugefreedom.com/wp-content/uploads/2026/11/prime-power-ramps.pdf)
+<span class="status-pill status-preprint">Preprint / Research Note</span> [DOI: 10.65323/gf-lab.2026.004](https://doi.org/10.65323/gf-lab.2026.004) [PDF](https://www.gaugefreedom.com/wp-content/uploads/2026/11/prime-power-ramps.pdf) [Code Repository](https://github.com/macielamaral/fibonacci-rh-formalizations)
+:::
+:::
+
+::: {.pub-item}
+::: {.pub-title}
+[An integer criterion for the critical lines at conductor five](https://www.gaugefreedom.com/an-integer-criterion-for-the-critical-lines-at-conductor-five/)
+:::
+::: {.pub-authors}
+Marcelo Maciel Amaral
+:::
+::: {.pub-venue}
+Gauge Freedom Field Notes (December 29, 2026)
+:::
+::: {.pub-links}
+<span class="status-pill status-preprint">Preprint / Research Note</span> [DOI: 10.65323/gf-lab.2026.008](https://doi.org/10.65323/gf-lab.2026.008) [PDF](https://www.gaugefreedom.com/wp-content/uploads/2026/12/conductor-five-integer.pdf) [Code Repository](https://github.com/macielamaral/riemann-hypothesis)
 :::
 :::
 
@@ -652,7 +667,7 @@ Zenodo (November 23, 2026)
 Marcelo Maciel Amaral, Michael Rios
 :::
 ::: {.pub-venue}
-Gauge Freedom Field Notes (November 30, 2026)
+Gauge Freedom Field Notes (November 29, 2026)
 :::
 ::: {.pub-links}
 <span class="status-pill status-preprint">Preprint / Research Note</span> [DOI: 10.65323/gf-lab.2026.005](https://doi.org/10.65323/gf-lab.2026.005) [PDF](https://www.gaugefreedom.com/wp-content/uploads/2026/11/Fibonacci-annulus-Gauge-Freedom-Field-Notes-005.pdf)

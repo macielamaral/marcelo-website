@@ -1,7 +1,8 @@
 ---
 title: "Riemann Hypothesis & Arithmetic Geometry"
 pagetitle: "Riemann Hypothesis Research | Marcelo Maciel Amaral"
-description: "Riemann Hypothesis research connecting prime-power ramps, Fibonacci geometry, and zeta statistics, with the independent cancellation estimate still open."
+description: "Independent Riemann Hypothesis research: five preprints, a conductor-five integer criterion, and Lean-verified finite sampling. The arithmetic bound remains open."
+keywords: [Riemann Hypothesis, arithmetic geometry, Fibonacci geometry, conductor five, integer criterion, Lean formalization]
 bibliography: ../../publications/references.bib
 include-after-body:
   text: |
@@ -12,7 +13,8 @@ include-after-body:
       "@id": "https://marcelomacielamaral.com/research/riemann-hypothesis/#webpage",
       "url": "https://marcelomacielamaral.com/research/riemann-hypothesis/",
       "name": "Riemann Hypothesis & Arithmetic Geometry",
-      "description": "Riemann Hypothesis research connecting prime-power ramps, Fibonacci geometry, and zeta statistics, with the independent cancellation estimate still open.",
+      "description": "Independent Riemann Hypothesis research: five preprints, a conductor-five integer criterion, and Lean-verified finite sampling. The arithmetic bound remains open.",
+      "dateModified": "2026-12-29",
       "author": {
         "@type": "Person",
         "@id": "https://marcelomacielamaral.com/#person",
@@ -20,6 +22,17 @@ include-after-body:
         "url": "https://marcelomacielamaral.com/bio/"
       },
       "about": {"@type": "Thing", "name": "Riemann Hypothesis"},
+      "citation": [
+        "https://doi.org/10.5281/zenodo.24457170",
+        "https://doi.org/10.5281/zenodo.24457284",
+        "https://doi.org/10.65323/gf-lab.2026.004",
+        "https://doi.org/10.65323/gf-lab.2026.005",
+        "https://doi.org/10.65323/gf-lab.2026.008"
+      ],
+      "relatedLink": [
+        "https://github.com/macielamaral/riemann-hypothesis",
+        "https://github.com/macielamaral/fibonacci-rh-formalizations"
+      ],
       "inLanguage": "en"
     }
     </script>
@@ -29,9 +42,41 @@ How can aperiodic geometry help us understand the arithmetic of prime powers and
 
 This independent research direction brings together Fibonacci cut-and-project geometry, adelic congruence windows, and statistical descriptions of prime powers. The current research preprints develop finite reconstruction results and analytic criteria for critical-line zeros. An independent arithmetic proof of the required bounds remains open.
 
+## An integer criterion: 24 versus 23
+
+The latest preprint, *An integer criterion for the critical lines at conductor five* (Field Note 008, December 29, 2026), encodes a run of squares in a positive integer $J_k$. Its construction uses weighted products, greatest common divisors after deletions, and a least-common-multiple correction. The prime-power layer $p^a$ has weight $7+\chi_5(p)^a$, where $\chi_5$ is the quadratic character modulo five; every layer at $p=5$ has weight seven [@amaral2026integercriterion, Section 2].
+
+A run starting at $k$ contains the $k$ squares $k^2,(k+1)^2,\ldots,(2k-1)^2$. Write $M_k=\sum_{n=k}^{2k-1}n^2$. Theorem 2 states that **both** critical-line assertions—for $\zeta(s)$ and $L(s,\chi_5)$—hold if and only if, for arbitrarily large integers $L$, **every perfect square** $k$ in the same window $[L^2,L^3/2]$ satisfies
+
+$$
+J_k\leq 2^{14kM_k+24k^3}.
+$$
+
+Here $k$ itself must be a square, in addition to the samples within its run being squares. Checking selected starts or one finite window does not establish this condition.
+
+Replacing 24 by 23 makes the window condition false. In base-two logarithms, the unconditional rounding term contributes $49/(3\ln 2)\approx23.564$ to the normalized excess $(\log_2 J_k-14kM_k)/k^3$. **Assuming both critical lines**, the total oscillation has magnitude below $1/(4\ln 2)<0.361$, with a remaining error tending to zero. Thus the normalized excess eventually lies strictly between 23 and 24. A window bound with 23 would itself imply both critical lines, then contradict that strict lower bound [@amaral2026integercriterion, Theorem 2 and Section 6].
+
+**This is an equivalence, not an independent proof of RH or of the conductor-five critical-line assertion. A direct arithmetic proof of the bound with 24 remains open.** The result concerns these two functions, not general GRH.
+
+[Field Note 008](https://www.gaugefreedom.com/an-integer-criterion-for-the-critical-lines-at-conductor-five/) · [DOI](https://doi.org/10.65323/gf-lab.2026.008) · [PDF](https://www.gaugefreedom.com/wp-content/uploads/2026/12/conductor-five-integer.pdf) · [Source and verification supplement](https://www.gaugefreedom.com/wp-content/uploads/2026/12/conductor-five-integer-supplement.zip)
+
+## Research chronology: April–December 2026
+
+My [public research chronology](https://github.com/macielamaral/riemann-hypothesis/blob/a3634d532c7894efd41a58bc88e41a3e09502da4/TIMELINE.md) traces this independent, AI-assisted program to April 2026, beginning with Fibonacci geometry and patch frequencies. Work on zeta Gibbs scaling followed in July. These are author-reported research milestones, distinct from the issue dates of the five public preprints:
+
+| Issue date | Research preprint |
+|:---|:---|
+| November 23, 2026 | [Fibonacci Cut-and-Project Interval Partitions: Geometry, Entropy, and Shell Estimates](https://doi.org/10.5281/zenodo.24457170) |
+| November 23, 2026 | [Critical Scaling and the Levy Correction Field of the Zeta Gibbs Sector](https://doi.org/10.5281/zenodo.24457284) |
+| November 23, 2026 | [Prime-power ramps on adelic windows and the degree-five Tate correspondence](https://doi.org/10.65323/gf-lab.2026.004) — Field Note 004 |
+| November 29, 2026 | [From Fibonacci lines to a conductor-five prime annulus](https://doi.org/10.65323/gf-lab.2026.005), with Michael Rios — Field Note 005 |
+| December 29, 2026 | [An integer criterion for the critical lines at conductor five](https://doi.org/10.65323/gf-lab.2026.008) — Field Note 008 |
+
+All five are research preprints. Field Note 005's PDF and DOI record give November 29 as its issue date; its web post is dated November 30 in UTC. The chronology distinguishes original research, checks of external work, and later joint work, with human and AI contributions recorded separately.
+
 ## Prime-power ramps and finite reconstruction
 
-The Field Note studies the smoothed sum
+Field Note 004 studies the smoothed sum
 
 $$
 F_{m,h}(X)=\sum_{n\geq 1}\Lambda(n)\,h(n)\left(\frac{X}{n}-1\right)_+,
@@ -43,9 +88,17 @@ At modulus ten, imposing $\sum_{j=0}^{9}h(j)=0$ leaves nine independent weights.
 
 A marked degree-five correspondence on Tate curves has a transpose of rank one on this nine-dimensional space. It annihilates the quadratic character $\chi_5$, while the Fibonacci inflation matrix recovers that character by counting invariant lines over prime fields. This comparison identifies exactly what these two constructions detect [@amaral2026primepowerramps, Propositions 3–4].
 
+### Lean-verified finite sampling theorem
+
+The [public Lean 4 formalization](https://github.com/macielamaral/fibonacci-rh-formalizations/tree/19716d8ac4ec7ce576efa597662dca7d47c92914/prime-power-sampling) covers Theorem 2 of Field Note 004 and its sharp modulus-ten example. For integers $m\ge1$ and $B\ge0$, let $r$ count the distinct residue classes modulo $m$ hit by prime powers through $B$. Samples 1 through $B+1$ then have rank $\min(r,m-1)$ on sum-zero real weights. Repeated visits count once; higher prime powers and nonunit residues are included.
+
+At modulus ten, the ranks are eight through sample 16 and nine through sample 17. The weight $h=\delta_6-\delta_0$ is invisible through 16 and gives exactly $\log(2)/16$ at 17. The completed proofs are [`PrimeRamp.finite_sample_rank` and `PrimeRamp.level_ten`](https://github.com/macielamaral/fibonacci-rh-formalizations/blob/19716d8ac4ec7ce576efa597662dca7d47c92914/prime-power-sampling/Solution.lean), with pinned dependencies and reproduction instructions in the project.
+
+**The Lean verification concerns finite recovery of weights.** It does not establish the analytic window estimates, the integer bound with 24, or either critical-line assertion.
+
 ## What this contributes to a Riemann Hypothesis proof
 
-Theorem 6 connects a sampled arithmetic estimate to the zeros of $\zeta(s)$ and the quadratic Dirichlet function $L(s,\chi_5)$. Its forward implication uses the external Alpöge–Claude integral window theorem.
+In Field Note 004, Theorem 6 connects a sampled arithmetic estimate to the zeros of $\zeta(s)$ and the quadratic Dirichlet function $L(s,\chi_5)$. Its forward implication uses the external Alpöge–Claude integral window theorem.
 
 For each $0<\eta<1/2$, the condition $M_\eta$ is a fourth-moment bound on the positive part of a specified arithmetic approximation. It is tested at integer fourth powers and both endpoints of windows $[Y,Y^{3/2}]$. Such windows must exist arbitrarily far out, with a constant uniform over the chosen windows and their dyadic blocks.
 
@@ -67,7 +120,7 @@ for every nontrivial zero $\rho$ of either function. Requiring these bounds alon
 
 *From Fibonacci lines to a conductor-five prime annulus*, with Michael Rios, studies square-sampled centered prime counts and an equivalent Gaussian-energy criterion for critical-line zeros of zeta and the conductor-five quadratic Dirichlet $L$-function. It connects the character weights to Fibonacci inflation and a degree-five isogeny. An independent arithmetic bound on the shortfalls or energy remains open [@amaral2026fibonacciannulus].
 
-[Gauge Freedom Field Note 005](https://www.gaugefreedom.com/from-fibonacci-lines-to-a-conductor-five-prime-annulus/) · Research preprint, November 30, 2026 · [DOI](https://doi.org/10.65323/gf-lab.2026.005) · [PDF](https://www.gaugefreedom.com/wp-content/uploads/2026/11/Fibonacci-annulus-Gauge-Freedom-Field-Notes-005.pdf)
+[Gauge Freedom Field Note 005](https://www.gaugefreedom.com/from-fibonacci-lines-to-a-conductor-five-prime-annulus/) · Research preprint, November 29, 2026 · [DOI](https://doi.org/10.65323/gf-lab.2026.005) · [PDF](https://www.gaugefreedom.com/wp-content/uploads/2026/11/Fibonacci-annulus-Gauge-Freedom-Field-Notes-005.pdf)
 
 ### Fibonacci window geometry
 
@@ -83,6 +136,8 @@ for every nontrivial zero $\rho$ of either function. Requiring these bounds alon
 
 ## Papers, explanation, and reproducibility
 
+- [Public research and reproducibility repository](https://github.com/macielamaral/riemann-hypothesis) — the five-preprint chronology, selected mathematical explanations, and reproducible finite checks. The [pinned reproduction guide](https://github.com/macielamaral/riemann-hypothesis/blob/a3634d532c7894efd41a58bc88e41a3e09502da4/REPRODUCE.md) separates finite numerical checks from the open infinite-window estimate.
+- [Fibonacci RH Formalizations](https://github.com/macielamaral/fibonacci-rh-formalizations) — Lean source, pinned dependencies, and build/Comparator instructions for the finite sampling theorem. Its formal proof scope is separate from the analytic criteria.
 - [Prime-power ramps on adelic windows and the degree-five Tate correspondence](https://www.gaugefreedom.com/prime-power-ramps-on-adelic-windows-and-the-degree-five-tate-correspondence/) — *Gauge Freedom Field Notes*, research preprint, November 23, 2026. [DOI](https://doi.org/10.65323/gf-lab.2026.004) · [PDF](https://www.gaugefreedom.com/wp-content/uploads/2026/11/prime-power-ramps.pdf) · [Public reproducibility supplement](https://www.gaugefreedom.com/wp-content/uploads/2026/11/prime-power-ramps-supplement.zip).
 - [The Riemann Hypothesis, Fibonacci Geometry, and a Seventeenth Sample](../../2026/11/23/riemann-hypothesis-fibonacci-prime-power-ramps/index.qmd) — an introduction to the three preprints and the remaining cancellation question.
 - [Publications and BibTeX](../../publications/index.qmd) — these records are classified as preprints or research notes.
